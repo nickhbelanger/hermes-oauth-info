@@ -1,7 +1,7 @@
 {
   "source": "https://ashlandleather.com",
   "max_checked": 260,
-  "collected_at": "2026-11-15T17:17:06.510627+00:00",
+  "collected_at": "2026-11-22T17:55:07.008715+00:00",
   "found": 15,
   "missing": [
     180,
@@ -49,14 +49,16 @@
     222,
     223,
     224,
+    228,
+    236,
+    239,
     240,
-    259,
+    241,
     260
   ],
   "errors": {
-    "242": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "243": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "241": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
+    "242": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "244": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "245": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "246": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
@@ -70,8 +72,9 @@
     "254": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "255": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "256": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
+    "258": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "257": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "258": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /"
+    "259": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /"
   },
   "products": [
     {
