@@ -1,7 +1,7 @@
 {
   "source": "https://ashlandleather.com",
   "max_checked": 260,
-  "collected_at": "2026-11-22T17:55:07.008715+00:00",
+  "collected_at": "2026-11-29T18:46:16.650362+00:00",
   "found": 15,
   "missing": [
     180,
@@ -53,28 +53,28 @@
     236,
     239,
     240,
-    241,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
     260
   ],
   "errors": {
-    "243": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
+    "241": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "242": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
+    "243": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "244": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "245": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "246": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "247": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
     "248": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "249": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "250": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "251": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "252": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "253": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "254": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "255": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "256": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "258": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "257": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /",
-    "259": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /"
+    "249": "RetryError: HTTPSConnectionPool(host='ashlandleather.com', port=443): Max retries exceeded with url: /"
   },
   "products": [
     {
